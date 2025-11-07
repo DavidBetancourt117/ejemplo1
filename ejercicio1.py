@@ -1,3 +1,5 @@
 print("Hola mundo")
 nombre = str(input("Ingresa tu nombre: "))
-print(f"tu nombres es: {nombre}")
+print(f"tu nombre es: {nombre}")
+edad = (str(input("Ingresa tu edad: ")))
+print(f"Tu edad es: {edad}")
